@@ -1,6 +1,6 @@
 # Dynamic Mode Decomposition of Strait of Gibraltar Surface Currents
 
-Historical collaborative research, **Summer 2021**, under **Marko Budišić’s guidance**. This candidate documents Nipuni de Silva’s independently conducted DMD computational experiments and original results. It is not a newly reproduced benchmark.
+Historical collaborative research, **Summer 2021**, under **Dr. Marko Budišić’s guidance**. This candidate documents Nipuni de Silva’s independently conducted DMD computational experiments and original results. It is not a newly reproduced benchmark.
 
 ## Research objective and data
 
@@ -36,4 +36,6 @@ Inspect historical scripts without running them. They retain Windows/relative pa
 
 ## Status and rights
 
-Local release candidate; not committed or published by this preparation. Dataset provenance/redistribution and shared-helper permission remain unresolved; figure-display clearance is confirmed. No blanket license is asserted. Gavish–Donoho’s threshold helper is third-party GPLv3-or-later code and is not bundled. [Rights ledger](docs/REDISTRIBUTION.md) distinguishes own experiments from external material. The portfolio case study remains unpublished pending review.
+Authorized historical release. Dataset provenance/redistribution and shared-helper permission remain unresolved; figure-display clearance is confirmed. No blanket license is asserted. Gavish–Donoho’s threshold helper is third-party GPLv3-or-later code and is not bundled. [Rights ledger](docs/REDISTRIBUTION.md) distinguishes own experiments from external material. The corresponding portfolio case study documents these same historical limitations.
+
+**Acknowledgment:** Sathsara Dias led the broader ocean-dynamics project and supplied the dataset. See [research attribution](docs/ATTRIBUTION.md). The dataset and shared solver are excluded; availability and execution limitations are documented in [data/README.md](data/README.md) and [environments/MATLAB.md](environments/MATLAB.md).
