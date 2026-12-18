@@ -1,0 +1,56 @@
+[
+  {
+    "project": "DMD",
+    "source": "Gibralta/Data_Visualization/Gibraltar_pcolor_quiver.gif",
+    "source_sha256": "90be9371466e34ea650e89a8e343afdf2a904e7b841f3bf5e4577aa4aefa5de5",
+    "review_asset": "review-assets/gibraltar-dmd/surface-currents.png",
+    "sha256": "e05ec8d4e5dd12724680ab6ef558fc63f4bc98a7e80087090cf40d1b402bccf4",
+    "frame": 0,
+    "width": 560,
+    "height": 420,
+    "note": "Original surface-current speed and direction, first animation frame; no new simulation.",
+    "public_clearance": "Confirmed by Nipuni: figures cleared for public display; case remains unpublished pending review",
+    "website_asset": "assets/img/projects/gibraltar-dmd/surface-currents.png"
+  },
+  {
+    "project": "DMD",
+    "source": "Gibralta/DMD/Result of version 7/all snap shot SVD.png",
+    "source_sha256": "f91bc10ca725838463116896eb3abf4891e8b6949770db1ecc2920d3523a0a18",
+    "review_asset": "review-assets/gibraltar-dmd/singular-value-threshold.png",
+    "sha256": "f91bc10ca725838463116896eb3abf4891e8b6949770db1ecc2920d3523a0a18",
+    "frame": null,
+    "width": 560,
+    "height": 420,
+    "note": "Original version-7 full-window singular values and hard threshold.",
+    "public_clearance": "Confirmed by Nipuni: figures cleared for public display; case remains unpublished pending review",
+    "website_asset": "assets/img/projects/gibraltar-dmd/singular-value-threshold.png"
+  },
+  {
+    "project": "DMD",
+    "source": "DMD with Gibraltar-Applying DMD.pptx",
+    "source_sha256": "5d7e15de1f6a4f96afe710e3ca814b517934c75835bad118ec17353e54d1c677",
+    "review_asset": "review-assets/gibraltar-dmd/dmd-eigenvalue-spectrum.png",
+    "sha256": "572660000194d2a0dd2831f7f68ce9895ab12e1efc5982048ef9486ec4497031",
+    "frame": null,
+    "width": 457,
+    "height": 383,
+    "note": "Original June29,2021 update slide37: discrete eigenvalues relative to unit circle; separate earlier fit, not the later continuation rank sweep.",
+    "public_clearance": "Confirmed by Nipuni: figures cleared for public display; case remains unpublished pending review",
+    "slide": 37,
+    "archive_member": "ppt/media/image61.png",
+    "website_asset": "assets/img/projects/gibraltar-dmd/dmd-eigenvalue-spectrum.png"
+  },
+  {
+    "project": "DMD",
+    "source": "Gibralta/DMD/Result of version 7/Error data to DMD.png",
+    "source_sha256": "fb5490166aecb23b7e5fbf7c5be7236fdc65e70001b65499a109e810a2b475ff",
+    "review_asset": "review-assets/gibraltar-dmd/rank-and-continuation-errors.png",
+    "sha256": "fb5490166aecb23b7e5fbf7c5be7236fdc65e70001b65499a109e810a2b475ff",
+    "frame": null,
+    "width": 560,
+    "height": 420,
+    "note": "Original version-7 reconstruction/continuation rank sweep; errors normalized by full-matrix norm.",
+    "public_clearance": "Confirmed by Nipuni: figures cleared for public display; case remains unpublished pending review",
+    "website_asset": "assets/img/projects/gibraltar-dmd/rank-and-continuation-errors.png"
+  }
+]

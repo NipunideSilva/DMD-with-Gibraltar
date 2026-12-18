@@ -1,0 +1,8 @@
+# Preserve original research privately; publish only the reviewed allowlist.
+/Gibralta/
+/DMD with Gibraltar-Applying DMD.pptx
+/review-materials/
+/generated/
+/private/
+.DS_Store
+*.asv
