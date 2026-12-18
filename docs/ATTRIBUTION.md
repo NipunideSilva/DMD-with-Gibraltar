@@ -1,7 +1,7 @@
 # Research attribution
 
-Confirmed by Nipuni de Silva: collaborative investigation under Dr. Marko Budišić’s guidance. Sathsara Dias led the broader ocean-dynamics project and supplied its simulated surface-current data. Nipuni independently conducted DMD experiments incorporating team feedback; led snapshot construction, SVD/DMD implementation, spectral/modal analysis, reconstruction/continuation, numerical evaluation, visualization and reports/presentations. Research design/mathematical formulation were shared. Data acquisition and original preprocessing were not Nipuni’s responsibilities.
+**Nipuni de Silva** independently led snapshot construction, SVD/DMD implementation, spectral/modal analysis, reconstruction and continuation experiments, numerical evaluation, scientific visualization and research updates, incorporating team feedback.
 
-Sathsara Dias is credited for the broader project and supplied dataset, as confirmed by Nipuni. Ownership and redistribution rights for the supplied dmd.m helper remain unconfirmed; the helper is excluded. Confirming computational leadership does not establish sole ownership of shared solver code or the broader project. No invention of DMD/SVD is claimed.
+**Marko Budišić** guided the collaborative investigation. Research design and mathematical formulation were shared. **Sathsara Dias** led the broader ocean-dynamics project and supplied the simulation dataset. Original data acquisition and preprocessing are not Nipuni's contributions.
 
-Figure-display permission confirmed by Nipuni; shared dmd.m redistribution explicitly withheld. The deck is Nipuni’s informal research update, not a formal publication. Dataset permission remains separate and unconfirmed.
+The shared `dmd.m` solver is excluded because ownership and redistribution rights remain unconfirmed. Computational responsibility does not imply sole ownership of the broader project or invention of DMD/SVD. The four included figures have display clearance; the complete personal deck is an informal research update rather than a formal publication. Dataset rights remain separate.

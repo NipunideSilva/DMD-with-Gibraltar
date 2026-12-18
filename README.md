@@ -1,41 +1,40 @@
 # Dynamic Mode Decomposition of Strait of Gibraltar Surface Currents
 
-Historical collaborative research, **Summer 2021**, under **Dr. Marko Budišić’s guidance**. This candidate documents Nipuni de Silva’s independently conducted DMD computational experiments and original results. It is not a newly reproduced benchmark.
+**Collaborative research, Summer 2021.** Nipuni de Silva investigated low-dimensional modal representations, reconstruction and autonomous temporal continuation of simulated surface currents under **Marko Budišić's guidance**. **Sathsara Dias** led the broader ocean-dynamics project and supplied the simulation dataset.
 
-## Research objective and data
+## Research objective and methodology
 
-Study low-dimensional modal descriptions, reconstruction and autonomous temporal continuation of simulated surface currents near the Strait of Gibraltar. A colleague who led the broader ocean-dynamics investigation supplied the dataset. Nipuni did not own that broader project, acquire the data or perform its original preprocessing.
+The historical data comprise 144 hourly snapshots of eastward and northward surface-current velocity on a 190 × 96 grid. The experiments stack speed and velocity components into 54,720-dimensional states, apply singular value decomposition (SVD), and fit exact Dynamic Mode Decomposition (DMD). Eigenvalues, modes and modal amplitudes describe the fitted linear evolution. Earlier script versions use different component weights and time conventions.
 
-The supplied historical schema is U_S and V_S of size 190×96×144, geographic grids lat/lon of size190×96, hourly spacing and six days of snapshots. U_S/V_S are eastward/northward velocities; speed is sqrt(U_S²+V_S²). The actual dataset is **excluded** pending redistribution permission. This is surface-current modeling; sea-surface height, tidal forcing, simulator equations and calendar dates are not established by these artifacts.
+![Historical simulated surface currents](results/figures/surface-currents.png)
+
+Original surface-current visualization: speed and direction near the Strait of Gibraltar. This is a historical simulated-data output; no new simulation is represented.
 
 ## Contributions
 
-Nipuni led snapshot construction; SVD/DMD computational implementation; eigenvalue/mode analysis; reconstruction and continuation experiments; numerical evaluation; scientific visualization; and report/presentation preparation. She worked independently on these experiments with team suggestions and feedback. Research design and mathematical formulation were shared. Do not infer authorship of the shared dmd.m helper or dataset generation from this responsibility statement.
+Nipuni independently led snapshot construction, SVD/DMD implementation, spectral and mode analysis, reconstruction and continuation experiments, numerical evaluation, scientific visualization and research updates, with team feedback. Research design and mathematical formulation were shared. Data acquisition, original preprocessing, the broader project and ownership of shared solver code are not attributed to Nipuni. See [attribution](docs/ATTRIBUTION.md).
 
-## Candidate organization
+## Historical findings
 
-- [src/historical](src/historical/README.md): four byte-preserved experiment scripts, versions4–7.
-- [docs/METHODS.md](docs/METHODS.md): snapshot, SVD and exact-DMD formulation.
-- [docs/HISTORICAL_RESULTS.md](docs/HISTORICAL_RESULTS.md): versioned original results and limitations.
-- [data/README.md](data/README.md): missing/withheld input schema and provenance.
-- [environments/MATLAB.md](environments/MATLAB.md): dependencies, paths and future execution order.
-- [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md), [docs/REDISTRIBUTION.md](docs/REDISTRIBUTION.md): contributions and release gates.
-- [docs/RELEASE_CANDIDATE.md](docs/RELEASE_CANDIDATE.md): exact proposed public inventory.
+The first 130 snapshots were used for fitting and the remaining 14 for autonomous temporal continuation, without a later observed-state reset. The continuation window also informed rank selection, so it is not an independent out-of-sample validation. Historical ranks 58 and 65 come from different configurations, not a single reproduced optimum. [Versioned findings](docs/HISTORICAL_RESULTS.md) retain normalization, time-index and missing-helper limitations.
 
-All639 original files remain at their original paths, ignored rather than moved or deleted. Four selected original figures are cleared for public display by Nipuni and included under results/figures/. The shared dmd.m helper is explicitly NOT cleared and remains excluded, along with the dataset and full personal slide deck. The deck was an informal research update, not an official report/publication.
+## Repository guide
 
-## Methods and historical findings
+- [Four historical MATLAB scripts](src/historical/README.md), versions 4–7.
+- [Mathematical methods](docs/METHODS.md) and [historical results](docs/HISTORICAL_RESULTS.md).
+- [Data availability and schema](data/README.md).
+- [MATLAB setup and usage](environments/MATLAB.md).
+- [Artifact inventory](docs/ARTIFACTS.md) and [figure provenance](docs/figure-provenance.json).
+- [Attribution](docs/ATTRIBUTION.md) and [material-specific rights](docs/REDISTRIBUTION.md).
 
-A stacked speed/velocity state gives54,720features and144snapshots. Exact DMD uses an economical SVD, a reduced linear map, its eigenvalues/modes, minimum-norm amplitudes and exponential modal evolution. Rank selection compares a singular-value threshold with reconstruction/continuation errors. Early versions use different component weights and time conventions.
+## Data availability and usage
 
-Later experiments fit the first130snapshots and autonomously advance into the remaining14 without a later measured-state reset. The displayed continuation window also influences rank selection, so this is **not independent out-of-sample forecast validation**. Historical ranks58 and65 belong to different configurations; do not combine them or claim a reproduced optimum. See version-specific notes before interpreting any curve.
+The original `Surface_Data.mat` dataset and shared `dmd.m` solver are not distributed because their redistribution rights remain unresolved. The third-party Gavish–Donoho threshold helper and complete research-update deck are also excluded. Consequently, this repository does not provide a self-contained execution or independently reproduced result.
 
-## Inspection and execution
+MATLAB is required. The exact historical version and toolbox set are unknown. Inspect the scripts first; they contain legacy paths, write output and reference missing experimental helpers. The [execution notes](environments/MATLAB.md) list the required inputs and a separate-output workflow for a future reproduction. No physical-conservation, uncertainty, long-horizon accuracy or speedup guarantee is established.
 
-Inspect historical scripts without running them. They retain Windows/relative paths and can write figures or perform repeated SVD/DMD fits. The input dataset, shared dmd.m and some experimental helper paths are unavailable in this public candidate. [Execution notes](environments/MATLAB.md) document the prerequisites; no portable one-command reproduction is claimed. No package installation, simulation, model fitting or corrected result occurred during preparation.
+## References and related case study
 
-## Status and rights
+The thresholding method is due to Gavish and Donoho, [The Optimal Hard Threshold for Singular Values](https://arxiv.org/abs/1305.5870). It is an established method; its statistical assumptions have not been independently validated for this simulation.
 
-Authorized historical release. Dataset provenance/redistribution and shared-helper permission remain unresolved; figure-display clearance is confirmed. No blanket license is asserted. Gavish–Donoho’s threshold helper is third-party GPLv3-or-later code and is not bundled. [Rights ledger](docs/REDISTRIBUTION.md) distinguishes own experiments from external material. The corresponding portfolio case study documents these same historical limitations.
-
-**Acknowledgment:** Sathsara Dias led the broader ocean-dynamics project and supplied the dataset. See [research attribution](docs/ATTRIBUTION.md). The dataset and shared solver are excluded; availability and execution limitations are documented in [data/README.md](data/README.md) and [environments/MATLAB.md](environments/MATLAB.md).
+[Website case study](https://nipunidesilva.github.io/projects/tidal-dynamics-forecasting/) presents the original figures, contributions and limitations. No project-wide license is added; the rights documentation distinguishes included work from excluded collaborator and third-party materials.
